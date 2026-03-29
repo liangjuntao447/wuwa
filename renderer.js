@@ -1,0 +1,1 @@
+// 该文件已废弃，实际功能已由 launcher-renderer.js 统一实现。
